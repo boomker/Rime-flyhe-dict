@@ -1,3 +1,4 @@
+.tmp/
 .venv/
 .stfolder/
 __pycache__/
@@ -18,3 +19,6 @@ flypy_dyhot.dict.yaml
 flypy_dyhot_quanpin.dict.yaml
 flypy_sghot_quanpin.dict.yaml
 pinyin_cache.json
+
+# Go QA 工具构建产物
+tools/go/flypy-dict-check
