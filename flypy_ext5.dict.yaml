@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: flypy_super_ext5
-version: 2026.01.05
+version: 2026.11.29
 sort: by_weight
 ...
 
@@ -1374,7 +1374,7 @@ sort: by_weight
 按尺	an ii	1
 暗吃	an ii	1
 暗持	an ii	1
-按幢	an il	1
+按幢	an vl	1
 暗窗	an il	1
 暗闯	an il	1
 安传	an ir	1
@@ -1441,7 +1441,7 @@ sort: by_weight
 安蕨	an jt	1
 按诀	an jt	1
 暗觉	an jt	1
-暗鳜	an jt	1
+暗鳜	an gv	1
 俺举	an ju	1
 安局	an ju	1
 按局	an ju	1
@@ -2546,7 +2546,7 @@ sort: by_weight
 八齿	ba ii	1
 拔齿	ba ii	1
 罢池	ba ii	1
-八幢	ba il	1
+八幢	ba vl	1
 八床	ba il	1
 八川	ba ir	1
 八冲	ba is	1
@@ -2968,7 +2968,7 @@ sort: by_weight
 爸笑	ba xn	1
 巴协	ba xp	1
 拔薤	ba xp	1
-八宿	ba xq	1
+八宿	ba su	1
 八选	ba xr	1
 爸选	ba xr	1
 八凶	ba xs	1
@@ -4807,7 +4807,7 @@ sort: by_weight
 白创	bd il	1
 白床	bd il	1
 白闯	bd il	1
-百幢	bd il	1
+百幢	bd vl	1
 百床	bd il	1
 白串	bd ir	1
 白传	bd ir	1
@@ -5928,7 +5928,7 @@ sort: by_weight
 笨蝉	bf ij	1
 奔床	bf il	1
 奔窗	bf il	1
-本幢	bf il	1
+本幢	bf vl	1
 本床	bf il	1
 本窗	bf il	1
 奔船	bf ir	1
@@ -9172,7 +9172,7 @@ sort: by_weight
 搬卷	bj jr	1
 板卷	bj jr	1
 办绝	bj jt	1
-斑鳜	bj jt	1
+斑鳜	bj gv	1
 般爵	bj jt	1
 半局	bj ju	1
 半橘	bj ju	1
@@ -12427,7 +12427,7 @@ sort: by_weight
 别迟	bp ii	1
 别缠	bp ij	1
 别馋	bp ij	1
-别幢	bp il	1
+别幢	bp vl	1
 别床	bp il	1
 别船	bp ir	1
 别愁	bp iz	1
@@ -14644,7 +14644,7 @@ sort: by_weight
 被校	bw xn	1
 备鞋	bw xp	1
 贝歇	bw xp	1
-北宿	bw xq	1
+北宿	bw su	1
 北轩	bw xr	1
 北选	bw xr	1
 贝雄	bw xs	1
@@ -16504,7 +16504,7 @@ sort: by_weight
 测产	ce ij	1
 侧床	ce il	1
 厕床	ce il	1
-测幢	ce il	1
+测幢	ce vl	1
 侧传	ce ir	1
 测船	ce ir	1
 侧出	ce iu	1
@@ -28842,7 +28842,7 @@ sort: by_weight
 多迟	do ii	1
 多缠	do ij	1
 多创	do il	1
-多幢	do il	1
+多幢	do vl	1
 多床	do il	1
 多串	do ir	1
 多传	do ir	1
@@ -31938,7 +31938,7 @@ sort: by_weight
 读迟	du ii	1
 独缠	du ij	1
 杜闯	du il	1
-独幢	du il	1
+独幢	du vl	1
 独怆	du il	1
 堵船	du ir	1
 杜川	du ir	1
@@ -34625,7 +34625,7 @@ sort: by_weight
 二唱	er ih	1
 二尝	er ih	1
 二池	er ii	1
-二幢	er il	1
+二幢	er vl	1
 耳戳	er io	1
 二船	er ir	1
 二冲	er is	1
@@ -37394,7 +37394,7 @@ sort: by_weight
 风消	fg xn	1
 凤鞋	fg xp	1
 风挟	fg xp	1
-冯宿	fg xq	1
+冯宿	fg su	1
 风休	fg xq	1
 风袖	fg xq	1
 冯璇	fg xr	1
@@ -62945,7 +62945,7 @@ sort: by_weight
 互携	hu xp	1
 糊斜	hu xp	1
 胡谢	hu xp	1
-胡宿	hu xq	1
+胡宿	hu su	1
 胡秀	hu xq	1
 狐咺	hu xr	1
 胡喧	hu xr	1
@@ -67263,7 +67263,7 @@ sort: by_weight
 朝典	ic dm	1
 朝殿	ic dm	1
 抄掉	ic dn	1
-超调	ic tn	1
+超调	ic dn	1
 抄多	ic do	1
 抄掇	ic do	1
 炒多	ic do	1
@@ -88398,7 +88398,7 @@ sort: by_weight
 贾敕	jx ii	1
 贾驰	jx ii	1
 加缠	jx ij	1
-加幢	jx il	1
+加幢	jx vl	1
 加窗	jx il	1
 夹窗	jx il	1
 架床	jx il	1
@@ -111218,7 +111218,7 @@ sort: by_weight
 马九	ma jq	1
 马娟	ma jr	1
 马珏	ma jt	1
-麻鳜	ma jt	1
+麻鳜	ma gv	1
 码距	ma ju	1
 马局	ma ju	1
 马菊	ma ju	1
@@ -115998,7 +115998,7 @@ sort: by_weight
 妙曲	mn qu	1
 庙渠	mn qu	1
 苗区	mn qu	1
-缪塞	mn sd	1
+缪塞	mq sd	1
 妙色	mn se	1
 淼森	mn sf	1
 喵桑	mn sh	1
@@ -119003,7 +119003,7 @@ sort: by_weight
 那厂	na ih	1
 那唱	na ih	1
 拿尺	na ii	1
-哪幢	na il	1
+哪幢	na vl	1
 哪床	na il	1
 那床	na il	1
 那窗	na il	1
@@ -120936,7 +120936,7 @@ sort: by_weight
 男娼	nj ih	1
 难唱	nj ih	1
 难持	nj ii	1
-南幢	nj il	1
+南幢	nj vl	1
 南床	nj il	1
 南川	nj ir	1
 南船	nj ir	1
@@ -123713,7 +123713,7 @@ sort: by_weight
 频程	pb ig	1
 拼吃	pb ii	1
 拼迟	pb ii	1
-拼幢	pb il	1
+拼幢	pb vl	1
 拼床	pb il	1
 品川	pb ir	1
 拼串	pb ir	1
@@ -135655,7 +135655,7 @@ sort: by_weight
 拳厂	qr ih	1
 全吃	qr ii	1
 全创	qr il	1
-全幢	qr il	1
+全幢	qr vl	1
 全船	qr ir	1
 全冲	qr is	1
 全虫	qr is	1
@@ -138904,7 +138904,7 @@ sort: by_weight
 日长	ri ih	1
 日持	ri ii	1
 日潺	ri ij	1
-日幢	ri il	1
+日幢	ri vl	1
 日船	ri ir	1
 日紧	ri jb	1
 日近	ri jb	1
@@ -142608,7 +142608,7 @@ sort: by_weight
 三齿	sj ii	1
 三缠	sj ij	1
 三铲	sj ij	1
-三幢	sj il	1
+三幢	sj vl	1
 三床	sj il	1
 三串	sj ir	1
 三楚	sj iu	1
@@ -150581,7 +150581,7 @@ sort: by_weight
 添迟	tm ii	1
 田池	tm ii	1
 天蟾	tm ij	1
-添幢	tm il	1
+添幢	tm vl	1
 天传	tm ir	1
 天穿	tm ir	1
 天船	tm ir	1
@@ -152424,7 +152424,7 @@ sort: by_weight
 通长	ts ih	1
 通迟	ts ii	1
 铜尺	ts ii	1
-同幢	ts il	1
+同幢	ts vl	1
 铜床	ts il	1
 仝川	ts ir	1
 桐川	ts ir	1
@@ -154143,7 +154143,7 @@ sort: by_weight
 投迟	tz ii	1
 头产	tz ij	1
 头缠	tz ij	1
-头幢	tz il	1
+头幢	tz vl	1
 透窗	tz il	1
 偷串	tz ir	1
 偷传	tz ir	1
@@ -159165,7 +159165,7 @@ sort: by_weight
 失产	ui ij	1
 市廛	ui ij	1
 时产	ui ij	1
-十幢	ui il	1
+十幢	ui vl	1
 实创	ui il	1
 视床	ui il	1
 什川	ui ir	1
@@ -179569,7 +179569,7 @@ sort: by_weight
 王申	wh uf	1
 王绅	wh uf	1
 王莘	wh uf	1
-王谌	wh uf	1
+王谌	wh if	1
 网神	wh uf	1
 忘升	wh ug	1
 汪盛	wh ug	1
@@ -192978,7 +192978,7 @@ sort: by_weight
 休鲍	xq bc	1
 修薄	xq bc	1
 锈孢	xq bc	1
-宿白	xq bd	1
+宿白	su bd	1
 修本	xq bf	1
 修泵	xq bg	1
 修笔	xq bi	1
@@ -193083,7 +193083,7 @@ sort: by_weight
 休干	xq gj	1
 休光	xq gl	1
 修广	xq gl	1
-宿国	xq go	1
+宿国	su go	1
 锈果	xq go	1
 休官	xq gr	1
 休管	xq gr	1
@@ -193211,7 +193211,7 @@ sort: by_weight
 宿霖	xq lb	1
 修鳞	xq lb	1
 绣林	xq lb	1
-宿老	xq lc	1
+宿老	su lc	1
 休老	xq lc	1
 宿郎	xq lh	1
 袖廊	xq lh	1
@@ -193256,7 +193256,7 @@ sort: by_weight
 秀民	xq mb	1
 修茂	xq mc	1
 秀麦	xq md	1
-宿莽	xq mh	1
+宿莽	su mh	1
 宿秘	xq mi	1
 休密	xq mi	1
 修密	xq mi	1
@@ -193758,7 +193758,7 @@ sort: by_weight
 选迟	xr ii	1
 喧窗	xr il	1
 轩窗	xr il	1
-选幢	xr il	1
+选幢	xr vl	1
 喧传	xr ir	1
 宣处	xr iu	1
 萱椿	xr iy	1
@@ -201568,7 +201568,7 @@ sort: by_weight
 羊儿	yh er	1
 养法	yh fa	1
 杨发	yh fa	1
-杨玢	yh ff	1
+杨玢	yh bb	1
 杨芬	yh ff	1
 杨丰	yh fg	1
 杨凤	yh fg	1
@@ -208137,7 +208137,7 @@ sort: by_weight
 圆蟾	yr ij	1
 圆铲	yr ij	1
 院产	yr ij	1
-原幢	yr il	1
+原幢	yr vl	1
 原窗	yr il	1
 圆创	yr il	1
 圆床	yr il	1
@@ -209368,7 +209368,7 @@ sort: by_weight
 庸常	ys ih	1
 雍齿	ys ii	1
 用匙	ys ii	1
-涌幢	ys il	1
+涌幢	ys vl	1
 雍川	ys ir	1
 勇虫	ys is	1
 永初	ys iu	1
@@ -238571,7 +238571,7 @@ sort: by_weight
 古书里	gu uu li	1
 顾叔叔	gu uu uu	1
 雇水军	gu uv jy	1
-谷熟镇	gu uz vf	1
+谷熟镇	gu uu vf	1
 顾赵氏	gu vc ui	1
 骨折光	gu ve gl	1
 古镇里	gu vf li	1
@@ -304290,7 +304290,7 @@ sort: by_weight
 八仙玉液	ba xm yu ye	1
 巴谢拉尔	ba xp la er	1
 把鞋脱了	ba xp to le	1
-八宿棘豆	ba xq ji dz	1
+八宿棘豆	ba su ji dz	1
 八须兵鲶	ba xu bk nm	1
 霸婿崛起	ba xu jt qi	1
 拔下插头	ba xx ia tz	1
@@ -327473,7 +327473,7 @@ sort: by_weight
 从画面中	cs hx mm vs	1
 葱花穹顶	cs hx qs dk	1
 丛花山矾	cs hx uj fj	1
-丛花柞木	cs hx va mu	1
+丛花柞木	cs hx zo mu	1
 从化妆品	cs hx vl pb	1
 从后面看	cs hz mm kj	1
 从后向前	cs hz xl qm	1
@@ -330062,7 +330062,7 @@ sort: by_weight
 大脚超市	da jn ic ui	1
 大角角藻	da jn jn zc	1
 大角甲藻	da jn jx zc	1
-大觉寺统	da jn si ts	1
+大觉寺统	da jt si ts	1
 大角之战	da jn vi vj	1
 大脚丫子	da jn ya zi	1
 大角咽部	da jn yj bu	1
@@ -370175,7 +370175,7 @@ sort: by_weight
 光叶山姜	gl ye uj jl	1
 光叶山楂	gl ye uj va	1
 光叶薯蓣	gl ye uu yu	1
-光叶柞木	gl ye va mu	1
+光叶柞木	gl ye zo mu	1
 光叶苎麻	gl ye vu ma	1
 光叶碗蕨	gl ye wj jt	1
 广叶星蕨	gl ye xk jt	1
@@ -380462,7 +380462,7 @@ sort: by_weight
 海菖蒲属	hd ih pu uu	1
 嗨唱起来	hd ih qi ld	1
 海产干货	hd ij gj ho	1
-海幢街道	hd il jp dc	1
+海幢街道	hd vl jp dc	1
 还穿裙子	hd ir qy zi	1
 害虫防除	hd is fh iu	1
 害虫管理	hd is gr li	1
@@ -385739,7 +385739,7 @@ sort: by_weight
 黄波罗花	hl bo lo hx	1
 黄檗三笔	hl bo sj bi	1
 皇博网址	hl bo wh vi	1
-黄柏塬镇	hl bo yr vf	1
+黄柏塬镇	hl bd yr vf	1
 黄杯杜鹃	hl bw du jr	1
 黄背长鲈	hl bw ih lu	1
 黄贝街道	hl bw jp dc	1
@@ -456495,7 +456495,7 @@ sort: by_weight
 毛枝青冈	mc vi qk gh	1
 毛制裙裤	mc vi qy ku	1
 毛制台布	mc vi td bu	1
-毛枝柞木	mc vi va mu	1
+毛枝柞木	mc vi zo mu	1
 毛制毡呢	mc vi vj ne	1
 毛毡杜鹃	mc vj du jr	1
 毛毡花坛	mc vj hx tj	1
@@ -523612,7 +523612,7 @@ sort: by_weight
 神的泪目	uf de lw mu	1
 神的意思	uf de yi si	1
 神灯彩票	uf dg cd pn	1
-神灯杓蛤	uf dg uc ge	1
+神灯杓蛤	uf dg bn ha	1
 肾蒂断裂	uf di dr lp	1
 沈旦堡镇	uf dj bc vf	1
 身单力薄	uf dj li bo	1
@@ -545987,7 +545987,7 @@ sort: by_weight
 正常姿势	vg ih zi ui	1
 正常走路	vg ih zz lu	1
 正常走势	vg ih zz ui	1
-整幢出租	vg il iu zu	1
+整幢出租	vg vl iu zu	1
 整除部分	vg iu bu ff	1
 争春斗艳	vg iy dz yj	1
 证金公司	vg jb gs si	1
@@ -563308,7 +563308,7 @@ sort: by_weight
 文县卫矛	wf xm ww mc	1
 文献引用	wf xm yb ys	1
 文献研究	wf xm yj jq	1
-温宿黄耆	wf xq hl qi	1
+温宿黄耆	wf su hl qi	1
 文轩探花	wf xr tj hx	1
 文胸套装	wf xs tc vl	1
 吻胸视频	wf xs ui pb	1
@@ -573668,7 +573668,7 @@ sort: by_weight
 胃液缺乏	ww ye qt fa	1
 胃液酸度	ww ye sr du	1
 尾叶石韦	ww ye ui ww	1
-尾叶柞木	ww ye va mu	1
+尾叶柞木	ww ye zo mu	1
 尾叶五加	ww ye wu jx	1
 伪曳物线	ww ye wu xm	1
 尾叶绣球	ww ye xq qq	1
@@ -589878,7 +589878,7 @@ sort: by_weight
 绣闼雕甍	xq ta dn mg	1
 溴他西尼	xq ta xi ni	1
 休特古姆	xq te gu mu	1
-宿蹄盖蕨	xq ti gd jt	1
+宿蹄盖蕨	su ti gd jt	1
 溴替尼持	xq ti ni ii	1
 溴替唑仑	xq ti zo ly	1
 溴托齐林	xq to qi lb	1
@@ -632842,7 +632842,7 @@ sort: by_weight
 八仙逍遥汤	ba xm xn yc th	1
 把闲语闲言	ba xm yu xm yj	1
 八小时工作	ba xn ui gs zo	1
-八宿雪灵芝	ba xq xt lk vi	1
+八宿雪灵芝	ba su xt lk vi	1
 八雄蕊植物	ba xs rv vi wu	1
 八须鳞头鳅	ba xu lb tz qq	1
 拔牙者起义	ba ya ve qi yi	1
@@ -675130,7 +675130,7 @@ sort: by_weight
 朝鲜唐松草	ic xm th ss cc	1
 朝鲜天南星	ic xm tm nj xk	1
 朝鲜铁线莲	ic xm tp xm lm	1
-朝鲜少鳞鳜	ic xm uc lb jt	1
+朝鲜少鳞鳜	ic xm uc lb gv	1
 朝鲜山茱萸	ic xm uj vu yu	1
 超线性收敛	ic xm xk uz lm	1
 超显性效应	ic xm xk xn yk	1
@@ -678120,7 +678120,7 @@ sort: by_weight
 穿模轧头机	ir mo ya tz ji	1
 船模自航点	ir mo zi hh dm	1
 船模阻力仪	ir mo zu li yi	1
-川目少鳞鳜	ir mu uc lb jt	1
+川目少鳞鳜	ir mu uc lb gv	1
 川拟水龙骨	ir ni uv ls gu	1
 川南地不容	ir nj di bu rs	1
 川南风毛菊	ir nj fg mc ju	1
@@ -751755,7 +751755,7 @@ sort: by_weight
 喜迎开门红	xi yk kd mf hs	1
 西园喉药散	xi yr hz yc sj	1
 细圆齿火棘	xi yr ii ho ji	1
-西园戒幢寺	xi yr jp il si	1
+西园戒幢寺	xi yr jp vl si	1
 西园街街道	xi yr jp jp dc	1
 西原久美子	xi yr jq mw zi	1
 西园区街道	xi yr qu jp dc	1
@@ -756831,8 +756831,8 @@ sort: by_weight
 休闲又时尚	xq xm yz ui uh	1
 溴硝丙二醇	xq xn bk er iy	1
 羞羞的事情	xq xq de ui qk	1
-宿鸭湖街道	xq ya hu jp dc	1
-宿叶马先蒿	xq ye ma xm hc	1
+宿鸭湖街道	su ya hu jp dc	1
+宿叶马先蒿	su ye ma xm hc	1
 锈叶悬钩子	xq ye xr gz zi	1
 秀一波恩爱	xq yi bo en ai	1
 溴乙酰胆碱	xq yi xm dj jm	1
@@ -774073,7 +774073,7 @@ sort: by_weight
 阿里山鼠尾草	aa li uj uu ww cc	1
 阿里山獐牙菜	aa li uj vh ya cd	1
 阿里山五味子	aa li uj wu ww zi	1
-阿里山宿柱苔	aa li uj xq vu td	1
+阿里山宿柱苔	aa li uj su vu td	1
 阿里山羊耳蒜	aa li uj yh er sr	1
 阿里山鸢尾兰	aa li uj yr ww lj	1
 阿里云大数据	aa li yy da uu ju	1
