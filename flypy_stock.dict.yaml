@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-11-29
+# 更新时间：2026-11-30
 # 股票数量：5384
-# ST/*ST 注释数量：197
+# ST/*ST 注释数量：196
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-11-29"
+version: "2026-11-30"
 sort: by_weight
 ...
 
@@ -65,14 +65,12 @@ sort: by_weight
 # *ST明德	mk de	100
 # *ST易录	yi lu	100
 # *ST春兴	iy xk	100
-# *ST春天	iy tm	100
 # *ST景谷	jk gu	100
 # *ST未名	ww mk	100
 # *ST柳化	lq hx	100
 # *ST棒杰	bh jp	100
 # *ST正平	vg pk	100
 # *ST步森	bu sf	100
-# *ST沐邦	mu bh	100
 # *ST泉为	qr ww	100
 # *ST海利	hd li	100
 # *ST海华	hd hx	100
@@ -171,6 +169,7 @@ sort: by_weight
 # ST椰岛	ST ye dc	100
 # ST欢瑞	ST hr rv	100
 # ST沈化	ST uf hx	100
+# ST沐邦	ST mu bh	100
 # ST洲际	ST vz ji	100
 # ST派瑞	ST pd rv	100
 # ST浩丰	ST hc fg	100
@@ -424,7 +423,7 @@ TCL科技	TCL ke ji	100
 世纪华通	ui ji hx ts	100
 世纪天鸿	ui ji tm hs	100
 世纪恒通	ui ji hg ts	100
-世纪数码	ui ji uu ma	100
+世纪数	ui ji uu	100
 世纪瑞尔	ui ji rv er	100
 世纪鼎利	ui ji dk li	100
 世联行	ui lm hh	100
@@ -847,7 +846,6 @@ TCL科技	TCL ke ji	100
 九丰能源	jq fg ng yr	100
 九典制药	jq dm vi yc	100
 九华旅游	jq hx lv yz	100
-九号公司	jq hc gs si	100
 九安医疗	jq an yi ln	100
 九州一轨	jq vz yi gv	100
 九州通	jq vz ts	100
@@ -1405,7 +1403,7 @@ TCL科技	TCL ke ji	100
 华勤技术	hx qb ji uu	100
 华北制药	hx bw vi yc	100
 华升股份	hx ug gu ff	100
-华原股	hx yr gu	100
+华原股份	hx yr gu ff	100
 华厦眼科	hx ua yj ke	100
 华友钴业	hx yz gu ye	100
 华发股份	hx fa gu ff	100
@@ -1677,7 +1675,7 @@ TCL科技	TCL ke ji	100
 厦门国贸	xx mf go mc	100
 厦门港务	xx mf gh wu	100
 厦门空港	xx mf ks gh	100
-厦门象屿	xx mf xl yu	100
+厦门象	xx mf xl	100
 厦门钨业	xx mf wu ye	100
 厦门银行	xx mf yb hh	100
 友升股份	yz ug gu ff	100
@@ -3753,7 +3751,7 @@ TCL科技	TCL ke ji	100
 海天股份	hd tm gu ff	100
 海宁皮城	hd nk pi ig	100
 海安集团	hd an ji tr	100
-海容冷链	hd rs lg lm	100
+海容冷	hd rs lg	100
 海尔智家	hd er vi jx	100
 海尔生物	hd er ug wu	100
 海峡创新	hd xx il xb	100
@@ -4087,7 +4085,7 @@ TCL科技	TCL ke ji	100
 电科数字	dm ke uu zi	100
 电科网安	dm ke wh an	100
 电科芯片	dm ke xb pm	100
-电科蓝天	dm ke lj tm	100
+电科蓝	dm ke lj	100
 电科院	dm ke yr	100
 电连技术	dm lm ji uu	100
 电魂网络	dm hy wh lo	100
@@ -5254,7 +5252,7 @@ TCL科技	TCL ke ji	100
 锐新科技	rv xb ke ji	100
 锐明技术	rv mk ji uu	100
 锐科激光	rv ke ji gl	100
-锐翔智	rv xl vi	100
+锐翔智能	rv xl vi ng	100
 锡业股份	xi ye gu ff	100
 锡华科技	xi hx ke ji	100
 锡南科技	xi nj ke ji	100
@@ -5416,6 +5414,7 @@ TCL科技	TCL ke ji	100
 青岛食品	qk dc ui pb	100
 青木科技	qk mu ke ji	100
 青松建化	qk ss jm hx	100
+青海春天	qk hd iy tm	100
 青矩技术	qk ju ji uu	100
 青达环保	qk da hr bc	100
 青鸟智控	qk nn vi ks	100
