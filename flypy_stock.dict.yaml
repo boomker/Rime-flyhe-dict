@@ -3,8 +3,8 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-11-30
-# 股票数量：5384
+# 更新时间：2026-12-01
+# 股票数量：5385
 # ST/*ST 注释数量：196
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-11-30"
+version: "2026-12-01"
 sort: by_weight
 ...
 
@@ -288,7 +288,7 @@ TCL科技	TCL ke ji	100
 万讯自控	wj xy zi ks	100
 万辰集团	wj if ji tr	100
 万达信息	wj da xb xi	100
-万达轴承	wj da vz ig	100
+万达轴	wj da vz	100
 万通发展	wj ts fa vj	100
 万通智控	wj ts vi ks	100
 万通液压	wj ts ye ya	100
@@ -423,7 +423,7 @@ TCL科技	TCL ke ji	100
 世纪华通	ui ji hx ts	100
 世纪天鸿	ui ji tm hs	100
 世纪恒通	ui ji hg ts	100
-世纪数	ui ji uu	100
+世纪数码	ui ji uu ma	100
 世纪瑞尔	ui ji rv er	100
 世纪鼎利	ui ji dk li	100
 世联行	ui lm hh	100
@@ -846,6 +846,7 @@ TCL科技	TCL ke ji	100
 九丰能源	jq fg ng yr	100
 九典制药	jq dm vi yc	100
 九华旅游	jq hx lv yz	100
+九号公司	jq hc gs si	100
 九安医疗	jq an yi ln	100
 九州一轨	jq vz yi gv	100
 九州通	jq vz ts	100
@@ -1675,7 +1676,7 @@ TCL科技	TCL ke ji	100
 厦门国贸	xx mf go mc	100
 厦门港务	xx mf gh wu	100
 厦门空港	xx mf ks gh	100
-厦门象	xx mf xl	100
+厦门象屿	xx mf xl yu	100
 厦门钨业	xx mf wu ye	100
 厦门银行	xx mf yb hh	100
 友升股份	yz ug gu ff	100
@@ -3307,7 +3308,7 @@ TCL科技	TCL ke ji	100
 杰理科技	jp li ke ji	100
 杰瑞股份	jp rv gu ff	100
 杰美特	jp mw te	100
-杰锋动力	jp fg ds li	100
+杰锋动	jp fg ds	100
 松井股份	ss jk gu ff	100
 松原安全	ss yr an qr	100
 松发股份	ss fa gu ff	100
@@ -3751,7 +3752,7 @@ TCL科技	TCL ke ji	100
 海天股份	hd tm gu ff	100
 海宁皮城	hd nk pi ig	100
 海安集团	hd an ji tr	100
-海容冷	hd rs lg	100
+海容冷链	hd rs lg lm	100
 海尔智家	hd er vi jx	100
 海尔生物	hd er ug wu	100
 海峡创新	hd xx il xb	100
@@ -4085,7 +4086,7 @@ TCL科技	TCL ke ji	100
 电科数字	dm ke uu zi	100
 电科网安	dm ke wh an	100
 电科芯片	dm ke xb pm	100
-电科蓝	dm ke lj	100
+电科蓝天	dm ke lj tm	100
 电科院	dm ke yr	100
 电连技术	dm lm ji uu	100
 电魂网络	dm hy wh lo	100
