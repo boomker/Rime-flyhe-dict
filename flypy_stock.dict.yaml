@@ -3,8 +3,8 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-01
-# 股票数量：5385
+# 更新时间：2026-12-02
+# 股票数量：5386
 # ST/*ST 注释数量：196
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-01"
+version: "2026-12-02"
 sort: by_weight
 ...
 
@@ -125,7 +125,6 @@ sort: by_weight
 # ST八菱	ST ba lk	100
 # ST兴化	ST xk hx	100
 # ST凯利	ST kd li	100
-# ST创意	ST il yi	100
 # ST加加	ST jx jx	100
 # ST华扬	ST hx yh	100
 # ST华谊	ST hx yi	100
@@ -182,6 +181,7 @@ sort: by_weight
 # ST百利	ST bd li	100
 # ST百灵	ST bd lk	100
 # ST福能	ST fu ng	100
+# ST科蓝	ST ke lj	100
 # ST章鼓	ST vh gu	100
 # ST美克	ST mw ke	100
 # ST联光	ST lm gl	100
@@ -239,6 +239,7 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
+N傲拓	N ao to	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -288,7 +289,7 @@ TCL科技	TCL ke ji	100
 万讯自控	wj xy zi ks	100
 万辰集团	wj if ji tr	100
 万达信息	wj da xb xi	100
-万达轴	wj da vz	100
+万达轴承	wj da vz ig	100
 万通发展	wj ts fa vj	100
 万通智控	wj ts vi ks	100
 万通液压	wj ts ye ya	100
@@ -1274,6 +1275,7 @@ TCL科技	TCL ke ji	100
 创业黑马	il ye hw ma	100
 创元科技	il yr ke ji	100
 创力集团	il li ji tr	100
+创意信息	il yi xb xi	100
 创新医疗	il xb yi ln	100
 创新新材	il xb xb cd	100
 创源股份	il yr gu ff	100
@@ -3308,7 +3310,7 @@ TCL科技	TCL ke ji	100
 杰理科技	jp li ke ji	100
 杰瑞股份	jp rv gu ff	100
 杰美特	jp mw te	100
-杰锋动	jp fg ds	100
+杰锋动力	jp fg ds li	100
 松井股份	ss jk gu ff	100
 松原安全	ss yr an qr	100
 松发股份	ss fa gu ff	100
@@ -3578,7 +3580,7 @@ TCL科技	TCL ke ji	100
 沃特股份	wo te gu ff	100
 沃顿科技	wo dy ke ji	100
 沈阳机床	uf yh ji il	100
-沈鼓集团	uf gu ji tr	100
+沈鼓集	uf gu ji	100
 沐曦股份	mu xi gu ff	100
 沙河股份	ua he gu ff	100
 沙钢股份	ua gh gu ff	100
@@ -4334,7 +4336,6 @@ TCL科技	TCL ke ji	100
 科美诊断	ke mw vf dr	100
 科翔股份	ke xl gu ff	100
 科莱瑞迪	ke ld rv di	100
-科蓝软件	ke lj rr jm	100
 科达利	ke da li	100
 科达制造	ke da vi zc	100
 科达自控	ke da zi ks	100
