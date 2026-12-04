@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-02
-# 股票数量：5386
-# ST/*ST 注释数量：196
+# 更新时间：2026-12-04
+# 股票数量：5387
+# ST/*ST 注释数量：195
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-02"
+version: "2026-12-04"
 sort: by_weight
 ...
 
@@ -39,7 +39,6 @@ sort: by_weight
 # *ST华幸	hx xk	100
 # *ST华西	hx xi	100
 # *ST华鹏	hx pg	100
-# *ST卓然	vo rj	100
 # *ST南置	nj vi	100
 # *ST发展	fa vj	100
 # *ST同辉	ts hv	100
@@ -143,6 +142,7 @@ sort: by_weight
 # ST嘉澳	ST jx ao	100
 # ST复华	ST fu hx	100
 # ST大烨	ST da ye	100
+# ST天山	ST tm uj	100
 # ST天玑	ST tm ji	100
 # ST天际	ST tm ji	100
 # ST太重	ST td vs	100
@@ -167,7 +167,6 @@ sort: by_weight
 # ST棕榈	ST zs lv	100
 # ST椰岛	ST ye dc	100
 # ST欢瑞	ST hr rv	100
-# ST沈化	ST uf hx	100
 # ST沐邦	ST mu bh	100
 # ST洲际	ST vz ji	100
 # ST派瑞	ST pd rv	100
@@ -239,7 +238,7 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
-N傲拓	N ao to	100
+C傲拓	C ao to	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -2106,10 +2105,10 @@ TCL科技	TCL ke ji	100
 天富龙	tm fu ls	100
 天山生物	tm uj ug wu	100
 天山电子	tm uj dm zi	100
-天山股份	tm uj gu ff	100
 天山铝业	tm uj lv ye	100
 天岳先进	tm yt xm jb	100
 天工股份	tm gs gu ff	100
+天广实	tm gl ui	100
 天府文旅	tm fu wf lv	100
 天康生物	tm kh ug wu	100
 天微电子	tm ww dm zi	100
@@ -3579,8 +3578,9 @@ TCL科技	TCL ke ji	100
 沃森生物	wo sf ug wu	100
 沃特股份	wo te gu ff	100
 沃顿科技	wo dy ke ji	100
+沈阳化工	uf yh hx gs	100
 沈阳机床	uf yh ji il	100
-沈鼓集	uf gu ji	100
+沈鼓集团	uf gu ji tr	100
 沐曦股份	mu xi gu ff	100
 沙河股份	ua he gu ff	100
 沙钢股份	ua gh gu ff	100
