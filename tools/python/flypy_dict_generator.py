@@ -14,9 +14,7 @@ from functools import lru_cache
 from platform import system as systype
 
 from pypinyin import Style, lazy_pinyin
-
 from xhxm_map import xhxm_dict
-
 
 if systype() == "Windows":
     from pathlib import Path as pp
