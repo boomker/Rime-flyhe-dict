@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-06
+# 更新时间：2026-12-07
 # 股票数量：5387
 # ST/*ST 注释数量：195
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-06"
+version: "2026-12-07"
 sort: by_weight
 ...
 
@@ -5124,7 +5124,7 @@ TCL科技	TCL ke ji	100
 金富科技	jb fu ke ji	100
 金山办公	jb uj bj gs	100
 金岭矿业	jb lk kl ye	100
-金帝股份	jb di gu ff	100
+金帝股	jb di gu	100
 金开新能	jb kd xb ng	100
 金徽股份	jb hv gu ff	100
 金徽酒	jb hv jq	100
@@ -5480,7 +5480,7 @@ TCL科技	TCL ke ji	100
 香飘飘	xl pn pn	100
 马可波罗	ma ke bo lo	100
 马应龙	ma yk ls	100
-马矿股份	ma kl gu ff	100
+马矿股	ma kl gu	100
 马钢股份	ma gh gu ff	100
 驰宏锌锗	ii hs xb ve	100
 驰诚股份	ii ig gu ff	100
