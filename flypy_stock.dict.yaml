@@ -3,8 +3,8 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-07
-# 股票数量：5387
+# 更新时间：2026-12-08
+# 股票数量：5388
 # ST/*ST 注释数量：195
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-07"
+version: "2026-12-08"
 sort: by_weight
 ...
 
@@ -239,6 +239,7 @@ sort: by_weight
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
 C傲拓	C ao to	100
+N猎奇智能	N lp qi vi ng	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -366,7 +367,6 @@ TCL科技	TCL ke ji	100
 三角轮胎	sj jn ly td	100
 三角防务	sj jn fh wu	100
 三诺生物	sj no ug wu	100
-三超新材	sj ic xb cd	100
 三达膜	sj da mo	100
 三鑫医疗	sj xb yi ln	100
 三钢闽光	sj gh mb gl	100
@@ -1653,6 +1653,7 @@ TCL科技	TCL ke ji	100
 博腾股份	bo tg gu ff	100
 博苑新材	bo yr xb cd	100
 博菲电气	bo fw dm qi	100
+博达新能	bo da xb ng	100
 博迁新材	bo qm xb cd	100
 博迅生物	bo xy ug wu	100
 博迈科	bo md ke	100
@@ -3068,7 +3069,7 @@ TCL科技	TCL ke ji	100
 方正电机	fh vg dm ji	100
 方正科技	fh vg ke ji	100
 方正证券	fh vg vg qr	100
-方正阀门	fh vg fa mf	100
+方正阀	fh vg fa	100
 方盛制药	fh ug vi yc	100
 方盛股份	fh ug gu ff	100
 方直科技	fh vi ke ji	100
@@ -5124,7 +5125,7 @@ TCL科技	TCL ke ji	100
 金富科技	jb fu ke ji	100
 金山办公	jb uj bj gs	100
 金岭矿业	jb lk kl ye	100
-金帝股	jb di gu	100
+金帝股份	jb di gu ff	100
 金开新能	jb kd xb ng	100
 金徽股份	jb hv gu ff	100
 金徽酒	jb hv jq	100
@@ -5480,7 +5481,7 @@ TCL科技	TCL ke ji	100
 香飘飘	xl pn pn	100
 马可波罗	ma ke bo lo	100
 马应龙	ma yk ls	100
-马矿股	ma kl gu	100
+马矿股份	ma kl gu ff	100
 马钢股份	ma gh gu ff	100
 驰宏锌锗	ii hs xb ve	100
 驰诚股份	ii ig gu ff	100
