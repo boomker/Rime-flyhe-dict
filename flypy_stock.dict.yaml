@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-08
-# 股票数量：5388
-# ST/*ST 注释数量：195
+# 更新时间：2026-12-09
+# 股票数量：5387
+# ST/*ST 注释数量：196
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-08"
+version: "2026-12-09"
 sort: by_weight
 ...
 
@@ -140,6 +140,7 @@ sort: by_weight
 # ST嘉应	ST jx yk	100
 # ST嘉必优	ST jx bi yz	100
 # ST嘉澳	ST jx ao	100
+# ST国晟	ST go ig	100
 # ST复华	ST fu hx	100
 # ST大烨	ST da ye	100
 # ST天山	ST tm uj	100
@@ -238,8 +239,7 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
-C傲拓	C ao to	100
-N猎奇智能	N lp qi vi ng	100
+C猎奇智能	C lp qi vi ng	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -1098,6 +1098,7 @@ TCL科技	TCL ke ji	100
 健盛集团	jm ug ji tr	100
 健麾信息	jm hv xb xi	100
 傲农生物	ao ns ug wu	100
+傲拓科技	ao to ke ji	100
 儒意电影	ru yi dm yk	100
 儒竞科技	ru jk ke ji	100
 元创股份	yr il gu ff	100
@@ -1899,7 +1900,6 @@ TCL科技	TCL ke ji	100
 国新能源	go xb ng yr	100
 国旅联合	go lv lm he	100
 国星光电	go xk gl dm	100
-国晟科技	go ig ke ji	100
 国机汽车	go ji qi ie	100
 国机精工	go ji jk gs	100
 国机通用	go ji ts ys	100
@@ -3069,7 +3069,7 @@ TCL科技	TCL ke ji	100
 方正电机	fh vg dm ji	100
 方正科技	fh vg ke ji	100
 方正证券	fh vg vg qr	100
-方正阀	fh vg fa	100
+方正阀门	fh vg fa mf	100
 方盛制药	fh ug vi yc	100
 方盛股份	fh ug gu ff	100
 方直科技	fh vi ke ji	100
