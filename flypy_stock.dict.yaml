@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-09
+# 更新时间：2026-12-10
 # 股票数量：5387
 # ST/*ST 注释数量：196
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-09"
+version: "2026-12-10"
 sort: by_weight
 ...
 
@@ -3307,7 +3307,7 @@ TCL科技	TCL ke ji	100
 杰华特	jp hx te	100
 杰恩股份	jp en gu ff	100
 杰普特	jp pu te	100
-杰理科技	jp li ke ji	100
+杰理科	jp li ke	100
 杰瑞股份	jp rv gu ff	100
 杰美特	jp mw te	100
 杰锋动力	jp fg ds li	100
