@@ -277,8 +277,14 @@ func checkLine(dictPath string, _type int, line string, lineNumber int) {
 	}
 
 	// text 不应该有非汉字内容，除了间隔号 · (Middle Dot: U+00B7)和连接号 - (Hyphen-Minus: U+002D)
+	// [flypy] 一字线连接号/破折号 — (U+2014) 和 en dash – (U+2013) 同属 GB/T 15834 的连接号、破折号，
+	// zhwiki/ext5 的百科词条里大量用于“巴黎–鲁昂”“哔——”这类名称，不算错误
+	connRune := "·-"
+	if !QuanpinMode {
+		connRune = "·-—–"
+	}
 	for _, c := range text {
-		if !unicode.Is(unicode.Han, c) && !strings.ContainsRune("·-", c) {
+		if !unicode.Is(unicode.Han, c) && !strings.ContainsRune(connRune, c) {
 			fmt.Println("❌ text 含有非汉字内容：", line)
 			break
 		}
@@ -299,9 +305,10 @@ func checkLine(dictPath string, _type int, line string, lineNumber int) {
 	if code != "" {
 		codeCount := len(strings.Split(code, " "))
 		textCount := utf8.RuneCountInString(text)
-		if strings.ContainsAny(text, "·-") {
-			textCount -= strings.Count(text, "·")
-			textCount -= strings.Count(text, "-")
+		for _, r := range connRune {
+			if strings.ContainsRune(text, r) {
+				textCount -= strings.Count(text, string(r))
+			}
 		}
 		if strings.HasPrefix(text, "# ") {
 			textCount -= 2
@@ -330,7 +337,7 @@ func checkLine(dictPath string, _type int, line string, lineNumber int) {
 	// 依赖字->编码映射，缺失时跳过
 	if len(hanPinyin) > 0 && dictPath != HanziPath && (_type == 2 || _type == 3) && !hanPinyinFilter.Contains(text) {
 		// 把汉字和编码弄成一一对应关系，「小鹤码:xh ma」→「小:xh」「鹤:ma」
-		textWithoutSpecialChars := strings.NewReplacer("·", "", "-", "").Replace(text) // 去掉间隔号和连接号
+		textWithoutSpecialChars := strings.NewReplacer("·", "", "-", "", "—", "", "–", "").Replace(text) // 去掉间隔号、连接号、破折号
 		pinyins := strings.Split(code, " ")
 		i := 0
 		// [flypy] 字数与音节数不等的行（如 华侨城A）已在上方报告，这里跳过字级校验避免越界
