@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-13
+# 更新时间：2026-12-14
 # 股票数量：5388
-# ST/*ST 注释数量：195
+# ST/*ST 注释数量：194
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-13"
+version: "2026-12-14"
 sort: by_weight
 ...
 
@@ -54,7 +54,6 @@ sort: by_weight
 # *ST实达	ui da	100
 # *ST尔雅	er ya	100
 # *ST尼雅	ni ya	100
-# *ST岭南	lk nj	100
 # *ST帅电	uk dm	100
 # *ST广糖	gl th	100
 # *ST康乐	kh le	100
@@ -239,7 +238,6 @@ sort: by_weight
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
 C猎奇智能	C lp qi vi ng	100
-N邦泽	N bh ze	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -1567,7 +1565,7 @@ TCL科技	TCL ke ji	100
 协昌科技	xp ih ke ji	100
 协鑫能科	xp xb ng ke	100
 协鑫集成	xp xb ji ig	100
-卓兆点	vo vc dm	100
+卓兆点胶	vo vc dm jn	100
 卓创资讯	vo il zi xy	100
 卓易信息	vo yi xb xi	100
 卓翼科技	vo yi ke ji	100
@@ -5070,6 +5068,7 @@ TCL科技	TCL ke ji	100
 邦基科技	bh ji ke ji	100
 邦彦技术	bh yj ji uu	100
 邦德股份	bh de gu ff	100
+邦泽创科	bh ze il ke	100
 邮储银行	yz iu yb hh	100
 邵阳液压	uc yh ye ya	100
 郑中设计	vg vs ue ji	100
