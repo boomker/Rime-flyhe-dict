@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-14
-# 股票数量：5388
-# ST/*ST 注释数量：194
+# 更新时间：2026-12-15
+# 股票数量：5387
+# ST/*ST 注释数量：195
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-14"
+version: "2026-12-15"
 sort: by_weight
 ...
 
@@ -39,7 +39,6 @@ sort: by_weight
 # *ST华幸	hx xk	100
 # *ST华西	hx xi	100
 # *ST华鹏	hx pg	100
-# *ST南置	nj vi	100
 # *ST发展	fa vj	100
 # *ST同辉	ts hv	100
 # *ST启环	qi hr	100
@@ -64,6 +63,7 @@ sort: by_weight
 # *ST易录	yi lu	100
 # *ST春兴	iy xk	100
 # *ST景谷	jk gu	100
+# *ST晶华	jk hx	100
 # *ST未名	ww mk	100
 # *ST柳化	lq hx	100
 # *ST棒杰	bh jp	100
@@ -128,6 +128,7 @@ sort: by_weight
 # ST华铭	ST hx mk	100
 # ST华闻	ST hx wf	100
 # ST南新	ST nj xb	100
+# ST南置	ST nj vi	100
 # ST南都	ST nj du	100
 # ST司特	ST si te	100
 # ST合力泰	ST he li td	100
@@ -237,7 +238,6 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
-C猎奇智能	C lp qi vi ng	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -1172,7 +1172,7 @@ TCL科技	TCL ke ji	100
 兰卫医学	lj ww yi xt	100
 兰州银行	lj vz yb hh	100
 兰州黄河	lj vz hl he	100
-兰生股份	lj ug gu ff	100
+兰生股	lj ug gu	100
 兰石重装	lj ui vs vl	100
 兰花科创	lj hx ke il	100
 共创草坪	gs il cc pk	100
@@ -1354,7 +1354,7 @@ TCL科技	TCL ke ji	100
 北汽蓝谷	bw qi lj gu	100
 北特科技	bw te ke ji	100
 北玻股份	bw bo gu ff	100
-北矿检测	bw kl jm ce	100
+北矿检	bw kl jm	100
 北矿科技	bw kl ke ji	100
 北纬科技	bw ww ke ji	100
 北自科技	bw zi ke ji	100
@@ -1618,7 +1618,7 @@ TCL科技	TCL ke ji	100
 南网能源	nj wh ng yr	100
 南芯科技	nj xb ke ji	100
 南都物业	nj du wu ye	100
-南钢股份	nj gh gu ff	100
+南钢股	nj gh gu	100
 南风股份	nj fg gu ff	100
 博世科	bo ui ke	100
 博云新材	bo yy xb cd	100
@@ -3220,7 +3220,6 @@ TCL科技	TCL ke ji	100
 景津装备	jk jb vl bw	100
 晶丰明源	jk fg mk yr	100
 晶升股份	jk ug gu ff	100
-晶华微	jk hx ww	100
 晶华新材	jk hx xb cd	100
 晶合集成	jk he ji ig	100
 晶品特装	jk pb te vl	100
@@ -3985,6 +3984,7 @@ TCL科技	TCL ke ji	100
 特锐德	te rv de	100
 狄耐克	di nd ke	100
 狮头股份	ui tz gu ff	100
+猎奇智能	lp qi vi ng	100
 獐子岛	vh zi dc	100
 玉禾田	yu he tm	100
 玉马科技	yu ma ke ji	100
