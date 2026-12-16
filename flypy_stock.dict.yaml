@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-15
+# 更新时间：2026-12-16
 # 股票数量：5387
 # ST/*ST 注释数量：195
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-15"
+version: "2026-12-16"
 sort: by_weight
 ...
 
@@ -1172,7 +1172,7 @@ TCL科技	TCL ke ji	100
 兰卫医学	lj ww yi xt	100
 兰州银行	lj vz yb hh	100
 兰州黄河	lj vz hl he	100
-兰生股	lj ug gu	100
+兰生股份	lj ug gu ff	100
 兰石重装	lj ui vs vl	100
 兰花科创	lj hx ke il	100
 共创草坪	gs il cc pk	100
@@ -1354,7 +1354,7 @@ TCL科技	TCL ke ji	100
 北汽蓝谷	bw qi lj gu	100
 北特科技	bw te ke ji	100
 北玻股份	bw bo gu ff	100
-北矿检	bw kl jm	100
+北矿检测	bw kl jm ce	100
 北矿科技	bw kl ke ji	100
 北纬科技	bw ww ke ji	100
 北自科技	bw zi ke ji	100
@@ -1618,7 +1618,7 @@ TCL科技	TCL ke ji	100
 南网能源	nj wh ng yr	100
 南芯科技	nj xb ke ji	100
 南都物业	nj du wu ye	100
-南钢股	nj gh gu	100
+南钢股份	nj gh gu ff	100
 南风股份	nj fg gu ff	100
 博世科	bo ui ke	100
 博云新材	bo yy xb cd	100
