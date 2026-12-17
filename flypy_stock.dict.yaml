@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-16
+# 更新时间：2026-12-17
 # 股票数量：5387
 # ST/*ST 注释数量：195
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-16"
+version: "2026-12-17"
 sort: by_weight
 ...
 
@@ -4328,7 +4328,7 @@ TCL科技	TCL ke ji	100
 科汇股份	ke hv gu ff	100
 科沃斯	ke wo si	100
 科泰电源	ke td dm yr	100
-科润智控	ke ry vi ks	100
+科润智	ke ry vi	100
 科源制药	ke yr vi yc	100
 科瑞思	ke rv si	100
 科瑞技术	ke rv ji uu	100
