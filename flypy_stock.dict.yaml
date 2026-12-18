@@ -3,8 +3,8 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-17
-# 股票数量：5387
+# 更新时间：2026-12-18
+# 股票数量：5388
 # ST/*ST 注释数量：195
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-17"
+version: "2026-12-18"
 sort: by_weight
 ...
 
@@ -238,6 +238,7 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
+N泓毅	N hs yi	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -1933,7 +1934,7 @@ TCL科技	TCL ke ji	100
 国能日新	go ng ri xb	100
 国脉文化	go md wf hx	100
 国脉科技	go md ke ji	100
-国航远洋	go hh yr yh	100
+国航远	go hh yr	100
 国芯科技	go xb ke ji	100
 国芳集团	go fh ji tr	100
 国茂股份	go mc gu ff	100
@@ -4328,7 +4329,7 @@ TCL科技	TCL ke ji	100
 科汇股份	ke hv gu ff	100
 科沃斯	ke wo si	100
 科泰电源	ke td dm yr	100
-科润智	ke ry vi	100
+科润智控	ke ry vi ks	100
 科源制药	ke yr vi yc	100
 科瑞思	ke rv si	100
 科瑞技术	ke rv ji uu	100
