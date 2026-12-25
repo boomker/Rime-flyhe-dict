@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-24
+# 更新时间：2026-12-25
 # 股票数量：5388
 # ST/*ST 注释数量：196
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-24"
+version: "2026-12-25"
 sort: by_weight
 ...
 
@@ -196,7 +196,6 @@ sort: by_weight
 # ST豆神	ST dz uf	100
 # ST路通	ST lu ts	100
 # ST达华	ST da hx	100
-# ST远智	ST yr vi	100
 # ST迪威迅	ST di ww xy	100
 # ST迪瑞	ST di rv	100
 # ST通葡	ST ts pu	100
@@ -209,6 +208,7 @@ sort: by_weight
 # ST际华	ST ji hx	100
 # ST雪发	ST xt fa	100
 # ST雪浪	ST xt lh	100
+# ST高发	ST gc fa	100
 # ST麦趣	ST md qu	100
 # ST龙元	ST ls yr	100
 # ST龙大	ST ls da	100
@@ -3538,7 +3538,7 @@ TCL科技	TCL ke ji	100
 江南水务	jl nj uv wu	100
 江南高纤	jl nj gc xm	100
 江天化学	jl tm hx xt	100
-江天科	jl tm ke	100
+江天科技	jl tm ke ji	100
 江山欧派	jl uj ou pd	100
 江山股份	jl uj gu ff	100
 江河集团	jl he ji tr	100
@@ -3673,7 +3673,6 @@ TCL科技	TCL ke ji	100
 测绘股份	ce hv gu ff	100
 济川药业	ji ir yc ye	100
 济民健康	ji mb jm kh	100
-济高发展	ji gc fa vj	100
 浔兴股份	xy xk gu ff	100
 浙农股份	ve ns gu ff	100
 浙商中拓	ve uh vs to	100
@@ -5010,6 +5009,7 @@ TCL科技	TCL ke ji	100
 远光软件	yr gl rr jm	100
 远大健科	yr da jm ke	100
 远大控股	yr da ks gu	100
+远大智能	yr da vi ng	100
 远方信息	yr fh xb xi	100
 远望谷	yr wh gu	100
 远程股份	yr ig gu ff	100
