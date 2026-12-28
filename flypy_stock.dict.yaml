@@ -3,8 +3,8 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-27
-# 股票数量：5388
+# 更新时间：2026-12-28
+# 股票数量：5389
 # ST/*ST 注释数量：196
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
@@ -13,11 +13,11 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-27"
+version: "2026-12-28"
 sort: by_weight
 ...
 
-# *ST三六	sj lq	100
+# *ST三六五	sj lq wu	100
 # *ST三房	sj fh	100
 # *ST东智	ds vi	100
 # *ST东珠	ds vu	100
@@ -240,6 +240,7 @@ sort: by_weight
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
 C优邦科技	C yz bh ke ji	100
+N羲禾	N xi he	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -568,7 +569,7 @@ TCL科技	TCL ke ji	100
 中国中冶	vs go vs ye	100
 中国中车	vs go vs ie	100
 中国中铁	vs go vs tp	100
-中国交建	vs go jn jm	100
+中国交	vs go jn	100
 中国人保	vs go rf bc	100
 中国人寿	vs go rf uz	100
 中国出版	vs go iu bj	100
@@ -1482,7 +1483,7 @@ TCL科技	TCL ke ji	100
 华润三九	hx ry sj jq	100
 华润双鹤	hx ry ul he	100
 华润微	hx ry ww	100
-华润新能	hx ry xb ng	100
+华润新能源	hx ry xb ng yr	100
 华润材料	hx ry cd ln	100
 华润江中	hx ry jl vs	100
 华源控股	hx yr ks gu	100
@@ -2576,7 +2577,7 @@ TCL科技	TCL ke ji	100
 广弘控股	gl hs ks gu	100
 广日股份	gl ri gu ff	100
 广汇物流	gl hv wu lq	100
-广汇能源	gl hv ng yr	100
+广汇能	gl hv ng	100
 广汽集团	gl qi ji tr	100
 广济药业	gl ji yc ye	100
 广深铁路	gl uf tp lu	100
@@ -2650,7 +2651,7 @@ TCL科技	TCL ke ji	100
 建设机械	jm ue ji xp	100
 建设银行	jm ue yb hh	100
 建邦科技	jm bh ke ji	100
-建霖家居	jm lb jx ju	100
+建霖家	jm lb jx	100
 建龙微纳	jm ls ww na	100
 开创国际	kd il go ji	100
 开创电气	kd il dm qi	100
@@ -4129,8 +4130,8 @@ TCL科技	TCL ke ji	100
 百迈科	bd md ke	100
 百通能源	bd ts ng yr	100
 百邦科技	bd bh ke ji	100
-百隆东方	bd ls ds fh	100
-百龙创园	bd ls il yr	100
+百隆东	bd ls ds	100
+百龙创	bd ls il	100
 皇冠新材	hl gr xb cd	100
 皇台酒业	hl td jq ye	100
 皇氏集团	hl ui ji tr	100
@@ -4379,7 +4380,7 @@ TCL科技	TCL ke ji	100
 粤传媒	yt ir mw	100
 粤桂股份	yt gv gu ff	100
 粤海饲料	yt hd si ln	100
-粤芯半导	yt xb bj dc	100
+粤芯半导体	yt xb bj dc ti	100
 精创电气	jk il dm qi	100
 精华制药	jk hx vi yc	100
 精工科技	jk gs ke ji	100
