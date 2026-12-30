@@ -3,7 +3,7 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-29
+# 更新时间：2026-12-30
 # 股票数量：5389
 # ST/*ST 注释数量：196
 #
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-29"
+version: "2026-12-30"
 sort: by_weight
 ...
 
@@ -239,7 +239,6 @@ sort: by_weight
 苏常柴A	su ih id	100
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
-C优邦科技	C yz bh ke ji	100
 C羲禾	C xi he	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
@@ -457,7 +456,7 @@ TCL科技	TCL ke ji	100
 东岳硅材	ds yt gv cd	100
 东微半导	ds ww bj dc	100
 东方中科	ds fh vs ke	100
-东方创	ds fh il	100
+东方创业	ds fh il ye	100
 东方嘉盛	ds fh jx ug	100
 东方国信	ds fh go xb	100
 东方新能	ds fh xb ng	100
@@ -1007,6 +1006,7 @@ TCL科技	TCL ke ji	100
 优德精密	yz de jk mi	100
 优机股份	yz ji gu ff	100
 优迅股份	yz xy gu ff	100
+优邦科技	yz bh ke ji	100
 会畅科技	hv ih ke ji	100
 会稽山	kk ji uj	100
 会通股份	hv ts gu ff	100
@@ -1958,7 +1958,7 @@ TCL科技	TCL ke ji	100
 圣晖集成	ug hv ji ig	100
 圣泉集团	ug qr ji tr	100
 圣湘生物	ug xl ug wu	100
-圣诺生	ug no ug	100
+圣诺生物	ug no ug wu	100
 圣达生物	ug da ug wu	100
 圣邦股份	ug bh gu ff	100
 圣阳股份	ug yh gu ff	100
@@ -5499,7 +5499,7 @@ TCL科技	TCL ke ji	100
 高争民爆	gc vg mb bc	100
 高伟达	gc ww da	100
 高凌信息	gc lk xb xi	100
-高凯技术	gc kd ji uu	100
+高凯技	gc kd ji	100
 高华科技	gc hx ke ji	100
 高德红外	gc de hs wd	100
 高斯贝尔	gc si bw er	100
