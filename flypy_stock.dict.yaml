@@ -3,9 +3,9 @@
 #
 # 股票名称词库（沪深北A股）
 # 数据来源：AKShare / 交易所股票列表
-# 更新时间：2026-12-30
-# 股票数量：5389
-# ST/*ST 注释数量：196
+# 更新时间：2026-12-31
+# 股票数量：5392
+# ST/*ST 注释数量：195
 #
 # 使用方法：在 cn_dicts/ext/ 目录下放置此文件
 # 并在 import_tables 中添加：
@@ -13,7 +13,7 @@
 #
 ---
 name: flypy_stock
-version: "2026-12-30"
+version: "2026-12-31"
 sort: by_weight
 ...
 
@@ -192,7 +192,6 @@ sort: by_weight
 # ST荣科	ST rs ke	100
 # ST葫芦娃	ST hu lu wa	100
 # ST西王	ST xi wh	100
-# ST诺泰	ST no td	100
 # ST豆神	ST dz uf	100
 # ST路通	ST lu ts	100
 # ST达华	ST da hx	100
@@ -240,6 +239,8 @@ sort: by_weight
 陕国投A	uj go tz	100
 鲁泰A	lu td	100
 C羲禾	C xi he	100
+N宇隆科技	N yu ls ke ji	100
+N鑫巨宏	N xb ju hs	100
 S佳通	S jx ts	100
 TCL中环	TCL vs hr	100
 TCL智家	TCL vi jx	100
@@ -1429,7 +1430,7 @@ TCL科技	TCL ke ji	100
 华媒控股	hx mw ks gu	100
 华孚时尚	hx fu ui uh	100
 华宇软件	hx yu rr jm	100
-华安证券	hx an vg qr	100
+华安证	hx an vg	100
 华安鑫创	hx an xb il	100
 华宏科技	hx hs ke ji	100
 华宝新能	hx bc xb ng	100
@@ -2502,7 +2503,7 @@ TCL科技	TCL ke ji	100
 崧盛股份	ss ug gu ff	100
 嵘泰股份	rs td gu ff	100
 巍华新材	ww hx xb cd	100
-川仪股份	ir yi gu ff	100
+川仪股	ir yi gu	100
 川发龙蟒	ir fa ls mh	100
 川大智胜	ir da vi ug	100
 川宁生物	ir nk ug wu	100
@@ -4868,6 +4869,7 @@ TCL科技	TCL ke ji	100
 诺思格	no si ge	100
 诺斯贝尔	no si bw er	100
 诺普信	no pu xb	100
+诺泰生物	no td ug wu	100
 诺瓦星云	no wa xk yy	100
 诺禾致源	no he vi yr	100
 诺诚健华	no ig jm hx	100
@@ -5329,7 +5331,7 @@ TCL科技	TCL ke ji	100
 长飞光纤	ih fw gl xm	100
 长高电气	ih gc dm qi	100
 长鸿高科	ih hs gc ke	100
-长鹰硬科	ih yk yk ke	100
+长鹰硬	ih yk yk	100
 长龄液压	ih lk ye ya	100
 闰土股份	ry tu gu ff	100
 闽东电力	mb ds dm li	100
@@ -5499,7 +5501,7 @@ TCL科技	TCL ke ji	100
 高争民爆	gc vg mb bc	100
 高伟达	gc ww da	100
 高凌信息	gc lk xb xi	100
-高凯技	gc kd ji	100
+高凯技术	gc kd ji uu	100
 高华科技	gc hx ke ji	100
 高德红外	gc de hs wd	100
 高斯贝尔	gc si bw er	100
